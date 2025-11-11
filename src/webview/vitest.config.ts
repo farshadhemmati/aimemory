@@ -15,8 +15,6 @@ export default defineConfig({
 		tsconfigPaths(),
 	],
 	test: {
-		environment: "react",
-		setupFiles: ["./vitest.config.ts"],
 		environment: "happy-dom",
 		setupFiles: ["../../vitest.setup.ts"],
 		globals: true,
