@@ -13,7 +13,6 @@ updates:
         patterns:
           - "@types/vscode*"
           - "@vscode/*"
-        applies-to: version-updates
       dev-tools:
         patterns:
           - "@biomejs/*"
@@ -23,18 +22,15 @@ updates:
           - "vite*"
           - "tsx"
           - "typescript"
-        applies-to: version-updates
       testing:
         patterns:
           - "@vitest/*"
           - "vitest"
           - "cross-env"
-        applies-to: version-updates
       production:
         patterns:
           - "@modelcontextprotocol/*"
           - "zod"
-        applies-to: version-updates
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
@@ -59,7 +55,6 @@ updates:
       actions:
         patterns:
           - "*"
-        applies-to: version-updates
     open-pull-requests-limit: 2
     labels:
       - "dependencies"
