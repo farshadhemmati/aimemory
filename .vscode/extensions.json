@@ -15,7 +15,7 @@
 		// React 19 and Modern Frontend
 		"ambar.bundle-size",
 		"kisstkondoros.vscode-codemetrics",
-		"pflannery.vscode-versionlens",
+		"legalfina.npm-version-lens",
 		// Extension Development
 		"ms-vscode.vscode-extension-samples",
 		"ms-vscode.references-view",
